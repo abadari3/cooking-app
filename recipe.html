@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe - Cookbook</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a href="index.html" class="back-link">&larr; All recipes</a>
+            <h1 class="logo">Cookbook</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <article id="recipe-detail" class="recipe-detail"></article>
+        <p id="not-found" class="empty-state" hidden>
+            Recipe not found. <a href="index.html">Go back home</a>.
+        </p>
+    </main>
+
+    <script src="recipes.js"></script>
+    <script src="recipe.js"></script>
+</body>
+</html>
